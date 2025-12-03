@@ -1,0 +1,12 @@
+{
+  "name": "nuit-de-la-traversee-2026",
+  "version": "1.0.0",
+  "description": "Site de réservation pour la Nuit de la Traversée 2026",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["event", "registration", "vercel", "new-year"],
+  "author": "Impact Centre Chrétien",
+  "license": "MIT"
+}
